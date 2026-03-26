@@ -1,0 +1,10 @@
+{
+  "name": "tick-time-converter",
+  "version": "1.0.0",
+  "description": "Tick Time Converter",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}
